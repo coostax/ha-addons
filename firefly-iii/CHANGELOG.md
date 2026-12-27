@@ -1,7 +1,7 @@
 ## Changes
 
-## 🐛 Bug Fixes
+## 🚀 Features
 
-- update base image, force new build, update PHP @coostax (#147)
+- Update Firefly-iii version @coostax (#149)
 
-**Full Changelog**: https://github.com/coostax/addon-firefly-iii/compare/v3.1.39...v3.1.40
+**Full Changelog**: https://github.com/coostax/addon-firefly-iii/compare/v3.1.41...v3.1.42
